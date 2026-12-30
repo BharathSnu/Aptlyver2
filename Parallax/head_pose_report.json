@@ -1,0 +1,43 @@
+{
+    "duration_seconds": 37.9,
+    "head_pose": {
+        "average_absolute_yaw": 19.53,
+        "average_absolute_pitch": 126.63,
+        "average_absolute_roll": 119.71,
+        "average_head_movement": 4.85,
+        "total_head_movement": 5021.62
+    },
+    "head_turn_event_count": 5,
+    "head_turn_events": [
+        {
+            "start": 3.68,
+            "end": 6.13,
+            "duration": 2.46,
+            "direction": "LEFT"
+        },
+        {
+            "start": 6.44,
+            "end": 9.19,
+            "duration": 2.75,
+            "direction": "LEFT"
+        },
+        {
+            "start": 9.47,
+            "end": 10.75,
+            "duration": 1.27,
+            "direction": "LEFT"
+        },
+        {
+            "start": 26.34,
+            "end": 29.22,
+            "duration": 2.87,
+            "direction": "LEFT"
+        },
+        {
+            "start": 29.51,
+            "end": 32.45,
+            "duration": 2.94,
+            "direction": "LEFT"
+        }
+    ]
+}

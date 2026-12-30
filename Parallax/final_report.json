@@ -1,0 +1,15 @@
+{
+    "confidence_score": 63.16,
+    "nervousness_score": 12.1,
+    "stress_score": 14.7,
+    "engagement_score": 59.04,
+    "dominant_emotion": "neutral",
+    "emotion_confidence": 0,
+    "eye_contact_percentage": 57.47,
+    "look_away_percentage": 37.29,
+    "blink_count": 11,
+    "head_movement": 18.59,
+    "speech_rate": 0,
+    "pause_ratio": 0,
+    "voice_confidence": 0
+}

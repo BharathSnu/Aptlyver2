@@ -1,0 +1,76 @@
+{
+    "duration_seconds": 53.15,
+    "eye_contact_percentage": 57.47,
+    "look_away_percentage": 37.29,
+    "blink_count": 11,
+    "look_away_event_count": 10,
+    "look_away_events": [
+        {
+            "start": 16.06,
+            "end": 18.99,
+            "duration": 2.93,
+            "direction": "LEFT / DOWN"
+        },
+        {
+            "start": 19.23,
+            "end": 19.96,
+            "duration": 0.73,
+            "direction": "RIGHT / DOWN"
+        },
+        {
+            "start": 22.39,
+            "end": 26.86,
+            "duration": 4.47,
+            "direction": "RIGHT / DOWN"
+        },
+        {
+            "start": 27.84,
+            "end": 30.14,
+            "duration": 2.3,
+            "direction": "RIGHT / DOWN"
+        },
+        {
+            "start": 33.01,
+            "end": 35.05,
+            "duration": 2.05,
+            "direction": "RIGHT / UP"
+        },
+        {
+            "start": 35.12,
+            "end": 35.95,
+            "duration": 0.83,
+            "direction": "RIGHT / UP"
+        },
+        {
+            "start": 36.62,
+            "end": 37.62,
+            "duration": 0.99,
+            "direction": "LEFT / UP"
+        },
+        {
+            "start": 37.85,
+            "end": 40.56,
+            "duration": 2.71,
+            "direction": "RIGHT / UP"
+        },
+        {
+            "start": 42.06,
+            "end": 43.26,
+            "duration": 1.2,
+            "direction": "RIGHT / DOWN"
+        },
+        {
+            "start": 48.37,
+            "end": 49.93,
+            "duration": 1.56,
+            "direction": "RIGHT / CENTER"
+        }
+    ],
+    "head_pose": {
+        "average_absolute_yaw": 29.29,
+        "average_absolute_pitch": 18.2,
+        "average_absolute_roll": 36.26,
+        "average_head_movement": 18.59,
+        "total_head_movement": 25930.6
+    }
+}

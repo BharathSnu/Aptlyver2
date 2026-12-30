@@ -1,0 +1,22 @@
+{
+    "duration_seconds": 73.72,
+    "eye_contact_percentage": 87.11,
+    "look_away_percentage": 2.93,
+    "blink_count": 49,
+    "look_away_event_count": 2,
+    "longest_look_away_seconds": 0.7,
+    "look_away_events": [
+        {
+            "start": 43.95,
+            "end": 44.65,
+            "duration": 0.7,
+            "direction": "LEFT / DOWN"
+        },
+        {
+            "start": 62.24,
+            "end": 62.84,
+            "duration": 0.6,
+            "direction": "RIGHT / DOWN"
+        }
+    ]
+}
